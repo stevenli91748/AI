@@ -1,6 +1,9 @@
 * [一份 AI Robotics 第一个月逐日学习计划（Day 1–30）和 Ubuntu/ROS 2 安装命令及第一个 ROS 2 机器人项目完整代码结构](https://github.com/stevenli91748/AI/blob/master/AI%20%E6%9C%BA%E5%99%A8%E4%BA%BA/AI%20Robotics%20%E7%AC%AC%E4%B8%80%E4%B8%AA%E6%9C%88%E9%80%90%E6%97%A5%E5%AD%A6%E4%B9%A0%E8%AE%A1%E5%88%92%EF%BC%88Day%201%E2%80%9330%EF%BC%89.md)
 * [搭一套“完全在线的机器人 AI 开发环境”]()
 
+# TOOLS
+* [想在不买硬件的情况下做边缘AI/机器人工推理，租用物理板卡试试](https://inferencejungle.com/?campaign_id=chatgpt&oppref=gAAAAABrFQeOptWPIPlQ2nRfUzzLz-ipWHHT6MNKsRmatDp6IZ-4Z0R8eAPygEXNyxxJP159F5Zmt8hgKjB0NFDY3BjdDxD3hKZhd6gtmFlNYPtBP92xtD4w&olref=gAAAAABrFQeO--CLffIuqcODqQS9NJWuEBu4mCiWUJnR9CZ766lkVWhl7quv0WbyXYi1LtPc7m9AAPj9cRetcdPk1dWel7QUQY-AI9tvWZAErgFmQ04zjMdPSqi6DWXPGaDfMt0kqMNMRtt1y0yS1RUkJn8KFal7Dww)
+
 # 在线书籍
 * [大模型驱动的具身智能：架构、设计与实现](https://weread.qq.com/web/reader/03432e00813aba47fg012f64)
 * [人形机器人：从科幻走向现实](https://weread.qq.com/web/reader/090323b0813abbab7g016921)
