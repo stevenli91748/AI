@@ -11,6 +11,9 @@
 
 # TOOLS
 * [想在不买硬件的情况下做边缘AI/机器人工推理，租用物理板卡试试](https://inferencejungle.com/?campaign_id=chatgpt&oppref=gAAAAABrFQeOptWPIPlQ2nRfUzzLz-ipWHHT6MNKsRmatDp6IZ-4Z0R8eAPygEXNyxxJP159F5Zmt8hgKjB0NFDY3BjdDxD3hKZhd6gtmFlNYPtBP92xtD4w&olref=gAAAAABrFQeO--CLffIuqcODqQS9NJWuEBu4mCiWUJnR9CZ766lkVWhl7quv0WbyXYi1LtPc7m9AAPj9cRetcdPk1dWel7QUQY-AI9tvWZAErgFmQ04zjMdPSqi6DWXPGaDfMt0kqMNMRtt1y0yS1RUkJn8KFal7Dww)
+* NVIDIA
+  * [NVIDIA Developer Documentation ](https://developer.nvidia.com/)
+    * [Jetson AI Lab](https://www.jetson-ai-lab.com/tutorials/getting-started-with-jetson/)
 
 # 在线书籍
 * [大模型驱动的具身智能：架构、设计与实现](https://weread.qq.com/web/reader/03432e00813aba47fg012f64)
